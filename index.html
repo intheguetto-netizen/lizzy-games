@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lizzy Games</title>
+<meta name="claude:search" content="Portal web de Lizzy Games: seis videojuegos educativos de matemáticas en viñetas de cómic sobre papel amarillo pálido, con aire de estudio de tatuaje. Al pasar el ratón cada viñeta enseña el juego en marcha. Se filtra por tema, se abre la ficha con vídeo, estándares y QR, y se entra a jugar. Website, math games, landing page, español e inglés.">
+<meta name="description" content="Juegos de matemáticas gratis para clase, en español y en inglés. Free math games for the classroom, in Spanish and English.">
+<meta name="theme-color" content="#f8ecb4">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lizzy Games">
+<meta property="og:description" content="Juegos de matemáticas gratis para clase · Free math games for the classroom">
+<meta property="og:url" content="https://intheguetto-netizen.github.io/lizzy-games/">
+<meta property="og:image" content="https://intheguetto-netizen.github.io/lizzy-games/img/portada.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icono.png">
+<link rel="apple-touch-icon" href="img/icono.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- láminas de tatuaje con cosas de videojuegos -->
+    <g id="mando" stroke="#1b1713" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M38 132c-14-8-24-22-22-34 14-2 28 6 34 20M162 132c14-8 24-22 22-34-14-2-28 6-34 20" fill="#5d7d5a"/>
+      <path d="M20 102c10 6 18 14 24 26M180 102c-10 6-18 14-24 26" fill="none" stroke-width="3"/>
+      <path d="M93 62h14v62H93z" fill="#cfc6b4"/><path d="M102 64v58" stroke-width="3"/>
+      <circle cx="100" cy="38" r="30" fill="#b5322b"/><path d="M82 34c2-9 9-14 17-14" fill="none" stroke="#f6d9b8" stroke-width="5"/>
+      <path d="M108 60c10-3 17-12 18-22M114 52c4-3 6-7 7-11" fill="none" stroke-width="2.500"/>
+      <path d="M62 124h76l16 34H46z" fill="#d9a23a"/><path d="M46 158h108v20H46z" fill="#b98323"/>
+      <ellipse cx="100" cy="125" rx="20" ry="6" fill="#1b1713"/>
+      <ellipse cx="72" cy="143" rx="9" ry="6" fill="#b5322b"/><ellipse cx="128" cy="143" rx="9" ry="6" fill="#5d7d5a"/>
+      <path d="M140 164v8M132 164v8M124 164v8M116 166v5" stroke-width="2.500"/>
+    </g>
+    <g id="corazon" stroke="#1b1713" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M100 178V162H84V146H68V130H52V114H36V98H20V50H36V34H52V18H84V34H100V50V34H116V18H148V34H164V50H180V98H164V114H148V130H132V146H116V162H100z" fill="#b5322b" transform="translate(0 -6)"/>
+      <path d="M44 60V44H60" fill="none" stroke="#f6d9b8" stroke-width="8" stroke-linecap="butt"/>
+      <path d="M168 52v36M160 48v52M152 46v66M144 60v60M136 80v50" stroke-width="2.500"/>
+      <path d="M8 96l22-6v34l-22 10 8-20zM192 96l-22-6v34l22 10-8-20z" fill="#d9a23a"/>
+      <path d="M24 84c50-14 102-14 152 0v38c-50-14-102-14-152 0z" fill="#fffaf0"/>
+      <text x="100" y="109" text-anchor="middle" font-family="Rye,serif" font-size="29" fill="#1b1713" stroke="none">1 UP</text>
+    </g>
+  </defs>
+</svg>
+<header class="ancho cab">
+  <h1><img src="img/logo.webp" alt="Lizzy Games" width="1200" height="982"></h1>
+  <div class="lado">
+    <p class="lema" data-t="lema"></p>
+    <p data-t="intro"></p>
+    <nav class="nav">
+      <span id="enlaces" class="nav"></span>
+      <a href="#maestros" data-t="maestros"></a>
+      <div class="idioma" role="group" aria-label="Idioma / Language">
+        <button data-idioma="es" lang="es">Español</button><button data-idioma="en" lang="en">English</button>
+      </div>
+    </nav>
+  </div>
+  <div class="laminas" aria-hidden="true"><svg viewBox="0 0 200 190"><use href="#mando"/></svg><svg viewBox="0 0 200 190"><use href="#corazon"/></svg></div>
+</header>
+<p class="ancho pista"><span data-t="pasa" class="raton"></span><span data-t="toca" class="dedo"></span></p>
+
+<main class="ancho" id="secciones">
+  <noscript>
+    <p>Esta página necesita JavaScript. This page needs JavaScript. <a href="https://github.com/intheguetto-netizen">GitHub</a></p>
+  </noscript>
+</main>
+
+<section class="maestros" id="maestros">
+  <div class="ancho">
+    <div>
+      <h2 data-t="maestros"></h2>
+      <dl>
+        <div><dt data-t="m1"></dt><dd data-t="m1t"></dd></div>
+        <div><dt data-t="m2"></dt><dd data-t="m2t"></dd></div>
+        <div><dt data-t="m3"></dt><dd data-t="m3t"></dd></div>
+        <div id="guias"><dt data-t="m4"></dt><dd><ul></ul></dd></div>
+      </dl>
+    </div>
+    <div class="qr" id="qrweb"></div>
+  </div>
+</section>
+<footer><div class="ancho"><p><span data-t="pie"></span> <a href="https://github.com/intheguetto-netizen">GitHub</a></p></div></footer>
+
+<dialog id="ficha" aria-labelledby="fichaNombre"></dialog>
+
+<script src="vendor/qrcode.js"></script>
+<script src="juegos.js"></script>
+<script src="web.js"></script>
+</body>
+</html>
